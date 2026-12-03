@@ -48,16 +48,16 @@ This repository is being developed as the public reproducibility archive accompa
 
 The [Supplementary Methods and Reproducibility Materials](IBMED_Supplementary_Methods_Reproducibility.pdf) are currently available.
 
-The following files are being prepared for the revised manuscript submission:
+The following statistical reproducibility materials are available:
 
 | File | Purpose |
 | --- | --- |
-| `per_conversation_ratings.csv` | Per-conversation human and automated ratings for the multi-agent study. |
-| `LLM1_AI_Human_Agreement_Reproducibility.ipynb` | Executable Jupyter notebook reproducing the AI–human agreement analysis. |
+| [per_conversation_ratings.csv](per_conversation_ratings.csv) | Per-conversation human and automated ratings for the multi-agent study. |
+| [LLM1_AI_Human_Agreement_Reproducibility.ipynb](LLM1_AI_Human_Agreement_Reproducibility.ipynb) | Executable Jupyter notebook reproducing the AI–human agreement analysis. |
 
 ## Statistical Reproducibility
 
-Once deposited, download the notebook and CSV into the same directory, open the notebook in Jupyter, and run the cells in order. The analysis uses archived ratings and does not require LLM API calls or API credentials.
+Download the notebook and CSV into the same directory, open the notebook in Jupyter, and run the cells in order. The notebook requires NumPy, pandas, scikit-learn and Jupyter/IPython. It reproduces Table 2, including weighted kappa, paired bootstrap confidence intervals and observed agreement statistics. The analysis uses archived ratings and does not require LLM API calls or API credentials.
 
 Additional study-specific source code, conversation-generation and evaluation notebooks, and synthetic conversation data will be added progressively as curation and documentation are completed.
 
@@ -67,7 +67,7 @@ All clinical conversations used in this study were generated synthetically.
 
 **No real patient data, electronic health records, or patient-identifiable information were used in the generation or evaluation of the conversations.**
 
-Representative synthetic conversations are provided in the supplementary material. The planned per-conversation ratings CSV contains human and automated evaluation scores rather than patient records. Additional synthetic conversation data will be added as part of the wider reproducibility release.
+Representative synthetic conversations are provided in the supplementary material. The per-conversation ratings CSV contains human and automated evaluation scores rather than patient records. Additional synthetic conversation data will be added as part of the wider reproducibility release.
 
 ## Supplementary Material
 
